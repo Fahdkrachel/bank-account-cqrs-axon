@@ -1,0 +1,13 @@
+package com.fahdkrachel.bankaccount.events;
+
+import lombok.AllArgsConstructor;
+import lombok.Getter;
+import lombok.NoArgsConstructor;
+
+@Getter
+@AllArgsConstructor @NoArgsConstructor
+public class DebitAccountEvent {
+    private String accountId;
+    private double amount;
+    private String currency;
+}
